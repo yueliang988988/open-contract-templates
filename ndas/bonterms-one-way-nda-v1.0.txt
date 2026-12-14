@@ -1,0 +1,109 @@
+Bonterms One-Way NDA v. 1.0
+(Signable Version)
+1. Scope.
+1.1. Standard Agreement. This Bonterms One-Way Non-Disclosure Agreement Version 1.0 (Signable Version) (“NDA”) is a set of standard terms that
+allow the disclosing party (“Discloser”) to disclose Conﬁdential Information to the other party (“Recipient”).
+1.2. Entering this NDA. To enter into this NDA, the parties must: (a) identify the Discloser and Recipient, (b) specify the Key Terms and any
+Additional Terms and (c) sign in the space provided below. “Key Terms” means Purpose, Eﬀective Date, Term of NDA, Conﬁdentiality Period,
+Governing Law and Courts, each as speciﬁed below. "Additional Terms" means any additions to or modiﬁcations of this NDA speciﬁed below.
+The Key Terms and any Additional Terms will control in the event of any conﬂict with the terms of this NDA.
+2. Conﬁdential Information. “Conﬁdential Information” means information (including technical or business information, product designs or
+roadmaps, requirements, pricing, security and compliance documentation, technology, inventions or know-how) disclosed by or on behalf of
+Discloser to Recipient in connection with the Purpose, in any form, which (a) Discloser identiﬁes to Recipient as “conﬁdential” or “proprietary” or
+(b) should be reasonably understood as conﬁdential or proprietary due to its nature and the circumstances of its disclosure. Conﬁdential
+Information also includes the existence and status of the parties’ discussions.
+3. Use and Protection of Conﬁdential Information. Recipient will: (a) use Conﬁdential Information only for the Purpose, (b) not disclose
+Conﬁdential Information to third parties without Discloser’s prior approval, except pursuant to Section 5 (Permitted Disclosures), (c) protect
+Conﬁdential Information using at least the same precautions Recipient uses for its own similar information and no less than a reasonable standard
+of care, (d) not remove proprietary markings from Conﬁdential Information or reverse engineer technology provided as Conﬁdential Information
+and (e) not export Conﬁdential Information or any direct product of Conﬁdential Information in violation of export laws.
+4. Exceptions. Recipient’s obligations in this NDA do not apply to information that it can document: (a) is or becomes publicly available through no
+fault of Recipient, (b) it rightfully knew or possessed prior to receipt from Discloser without conﬁdentiality restrictions, (c) it rightfully received from
+a third party without conﬁdentiality restrictions or (d) it independently developed without using or referencing Conﬁdential Information.
+5. Permitted Disclosures.
+5.1. Representatives. Recipient may disclose Conﬁdential Information to its employees, agents, advisors, contractors and other representatives
+having a legitimate need to know for the Purpose, provided these representatives are bound by conﬁdentiality obligations no less protective of
+Discloser than this NDA and Recipient remains responsible for their compliance with this NDA. Recipient may also disclose the terms of this
+NDA, in conﬁdence, to its current or prospective investors, lenders or acquirers.
+5.2. Required by Law. Recipient may disclose Conﬁdential Information to the extent required by law, subpoena or court order, provided (to the
+extent legally permitted) it provides Discloser reasonable advance notice of the required disclosure and reasonably cooperates, at Discloser’s
+expense, with Discloser’s eﬀorts to obtain conﬁdential treatment for the Conﬁdential Information.
+6. Term and Termination. This NDA starts on the Eﬀective Date and expires at the end of the Term of NDA. Either party may terminate this NDA for
+any or no reason upon notice to the other party. Recipient’s obligations relating to Conﬁdential Information will survive for the Conﬁdentiality
+Period, despite expiration or termination of this NDA.
+7. Return or Destruction of Conﬁdential Information. When this NDA expires or terminates or upon Discloser’s request, Recipient will: (a) cease
+using Conﬁdential Information, (b) promptly after Discloser’s request, destroy all Conﬁdential Information in Recipient’s possession or control or
+return it to Discloser and (c) if requested by Discloser, conﬁrm its compliance with these obligations in writing. As an exception to part (b), Recipient
+may retain Conﬁdential Information in accordance with its standard backup or record retention policies or as required by law, but this NDA will
+continue to apply to the retained Conﬁdential Information.
+8. Proprietary Rights. Discloser retains all of its intellectual property and other rights in its Conﬁdential Information and its disclosure to Recipient
+grants no license under such rights. Nothing in this NDA prohibits Recipient from developing products, concepts, systems or techniques that are
+similar to or compete with products, concepts, systems or techniques described in Conﬁdential Information, provided Recipient does not violate any
+of its obligations under this NDA in connection with such development.
+9. Disclaimer. Conﬁdential Information is provided without warranties, “AS IS” and with all faults.
+10. Governing Law and Courts. The Governing Law governs this NDA and any action arising out of or relating to this NDA, without reference to
+conﬂict of law rules. The parties will adjudicate any such action in the Courts and each party consents to the exclusive jurisdiction and venue of the
+Courts for these purposes. Nonetheless, Discloser may seek equitable relief or enforcement of a judgment in any court of competent jurisdiction.
+11. Equitable Relief. A breach of this NDA may cause irreparable harm for which monetary damages are an insuﬃcient remedy. Upon a breach of
+this NDA, Discloser is entitled to seek appropriate equitable relief, including an injunction, in addition to its other remedies.
+12. General. Discloser has no obligation under this NDA to disclose Conﬁdential Information. Neither party has any obligation to proceed with any
+proposed transaction. Recipient may not assign this NDA without the prior approval of Discloser, except that Recipient may assign this NDA upon
+prior notice to Discloser in connection with a merger, reorganization, acquisition or other transfer of all or substantially all of Recipient’s assets or
+voting securities. Any non-permitted assignment is void. This NDA will bind and inure to the beneﬁt of each party’s permitted successors and
+assigns. Waivers must be signed by the waiving party’s authorized representative and cannot be implied from conduct. Any amendments to this
+NDA must be in writing and signed by each party’s authorized representatives. If any provision of this NDA is held unenforceable, it will be limited to
+the minimum extent necessary so the rest of this NDA remains in eﬀect. This NDA (which includes the Key Terms and any Additional Terms) is the
+parties’ entire agreement regarding its subject matter and supersedes any prior or contemporaneous agreements, statements or representations
+regarding its subject matter. In this NDA, headings are for convenience only and “including” and similar terms are to be construed without
+limitation. Notices, requests and approvals under this NDA must be sent in writing to the email or postal addresses speciﬁed for notices and are
+deemed delivered on receipt. This NDA may be executed in counterparts, including electronic copies, each of which is deemed an original and
+which together form the same agreement.
+Page 1
+Bonterms One-Way NDA Version 1.0 (Signable Version)
+© 2025 Bonterms, Inc. Free to use under CC BY 4.0.
+Learn more: Bonterms
+Bonterms publishes this Standard Agreement. Bonterms does not provide legal advice, does not guarantee the enforceability or eﬀect of these terms and has no liability relating to use of these terms.
+
+The following information is to be completed by the Discloser and Recipient entering into this NDA.
+Key Terms
+Purpose
+Effective Date
+Term of NDA
+Confidentiality Period
+Governing Law
+Courts
+Additional Terms
+The following additions to or modiﬁcations of the NDA, if any, are agreed to by the parties and control in the event of any conﬂicts:
+Type any Additional Terms here or attach as an exhibit and incorporate by reference (e.g., “See Exhibit A attached”).
+
+Signatures
+Agreed to as of the Eﬀective Date by each party’s authorized representative:
+Discloser: Name of disclosing company
+Recipient: Name of recipient company
+Signature:
+
+Signature:
+
+Name and Title:
+
+Name and Title:
+
+Notice Address (choose one or both):
+☐ Email:
+
+Notice Address (choose one or both):
+☐ Email:
+
+☐ Postal mail:
+
+☐ Postal mail:
+
+Date:
+
+Date:
+
+Page 2
+Bonterms One-Way NDA Version 1.0 (Signable Version)
+© 2025 Bonterms, Inc. Free to use under CC BY 4.0.
+Learn more: Bonterms
+Bonterms publishes this Standard Agreement. Bonterms does not provide legal advice, does not guarantee the enforceability or eﬀect of these terms and has no liability relating to use of these terms.

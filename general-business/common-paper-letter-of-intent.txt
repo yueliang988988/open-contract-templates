@@ -1,0 +1,24 @@
+Letter of Intent
+This non-binding letter of intent ("LOI") expresses our mutual excitement and intention to work together as detailed below. Final details, terms, and conditions will be as mutually agreed in a separate, binding agreement ("Definitive Agreement"). This LOI is meant to assist our negotiation of the Definitive Agreement. As such, this LOI is non-binding and no liability nor obligation is intended to be created between either of us, except for the portion called Confidentiality. This LOI does not require either of us to enter into a Definitive Agreement nor does it preclude the Definitive Agreement from including additional provisions.
+Our current intentions are as follows:
+Product
+We, the Provider identified below, will make available [ enter name of the product ] ("Product") to you, the Customer identified below.
+Functionality
+The Product will [ description of what the Product will do ].
+Fees
+You, the Customer, will pay us [ include description of fees ] for access to the Product.
+Launch Date
+We expect the Product to be ready on or around [ anticipated access / launch date ].
+Confidentiality
+Mutual: We each have or may disclose information about our company that is confidential or proprietary in nature or that should be reasonably understood as confidential or proprietary due to its nature and the circumstances of its disclosure ("Confidential Information"). Neither of us will (a) use the other's Confidential Information; nor (b) disclose the other's Confidential Information to anyone else except as required by applicable law. In addition, we each will protect the other's Confidential Information using at least the same protections that we use for our own similar information but no less than a reasonable standard of care. However, Provider may share this LOI and its terms with prospective investors or in the context of a potential corporate merger or acquisition.
+Incorporating existing NDA: We previously entered into a mutual non-disclosure agreement dated [ date of NDA ], which is incorporated by reference. This LOI and the details in it are each of our Confidential Information subject to the NDA. However, Provider may share this LOI and its terms with prospective investors or in the context of a potential corporate merger or acquisition.
+One-way: We, the Provider, has or may disclose information about our company that is confidential or proprietary in nature or that should be reasonably understood as confidential or proprietary due to its nature and the circumstances of its disclosure ("Confidential Information"). You, the Customer, will not (a) use our Confidential Information; nor (b) disclose our Confidential Information to anyone else except as required by applicable law. In addition, you will protect our Confidential Information using at least the same protections that you use for your own similar information but no less than a reasonable standard of care. For clarity, we, the Provider, may share this LOI and its terms with prospective investors or in the context of a potential corporate merger or acquisition.
+Mutual (no disclosure to investors or acquirers): We each have or may disclose information about our company that is confidential or proprietary in nature or that should be reasonably understood as confidential or proprietary due to its nature and the circumstances of its disclosure ("Confidential Information"). Neither of us will (a) use the other's Confidential Information; nor (b) disclose the other's Confidential Information to anyone else except as required by applicable law. In addition, we each will protect the other's Confidential Information using at least the same protections that we use for our own similar information but no less than a reasonable standard of care.
+Incorporating existing NDA (no disclosure to investors or acquirers): We previously entered into a mutual non-disclosure agreement dated [ date of NDA ], which is incorporated by reference. This LOI and the details in it are each of our Confidential Information subject to the NDA.
+By signing this LOI, each party acknowledges their intent as outlined in the LOI and agrees to the confidentiality terms.
+	PROVIDER: [official company name]		CUSTOMER: [official company name]
+Signature
+Print Name
+Title
+Contact Address
+Date
